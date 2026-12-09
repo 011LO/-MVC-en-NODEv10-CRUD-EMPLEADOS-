@@ -1,0 +1,9 @@
+{
+  "name": "empleados.frontend",
+  "version": "0.0.0",
+  "description": "Empleados.Frontend",
+  "main": "server.js",
+  "author": {
+    "name": ""
+  }
+}
